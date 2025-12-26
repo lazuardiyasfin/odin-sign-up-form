@@ -1,0 +1,59 @@
+@font-face {
+    font-family: Norse-Bold;
+    src: url("./assets/Norse-Bold.otf");
+    font-weight: bold;
+    font-style: normal;
+}
+
+/* CSS Reset */
+
+:root {
+  line-height: 1.5;
+}
+
+h1, h2, h3, h4, h5, figure, p, ol, ul {
+  margin: 0;
+}
+
+ol[role="list"], ul[role="list"] {
+  list-style: none;
+  padding-inline: 0;
+}
+
+h1, h2, h3, h4, h5 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+img {
+  display: block;
+  max-inline-size: 100%;
+}
+
+/* Sidebar */
+
+aside {
+  background-image: url("./assets/background.jpg");
+  text-align: center;
+  color: white;
+}
+
+.logo-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.logo-bar a {
+  text-decoration: none;
+  color: white;
+  font-family: Norse-Bold;
+  font-size: 200px;
+}
+
+small a {
+  text-decoration: underline;
+  color: white;
+}
+
